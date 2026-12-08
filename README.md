@@ -37,20 +37,11 @@ simulated in Gazebo.
 
 ## Demo
 
-### Cartesian Trajectory Planning
-
 <p align="center">
-  <img src="docs/media/cartesian_planning.gif"
-       alt="Cartesian trajectory planning demonstration"
+  <img src="https://drive.google.com/uc?export=view&id=1UoxxS-7pokdOwdiFl92AJ5L-Jqb-CuxH"
+       alt="Robotic arm trajectory planning and control demonstration"
        width="90%">
 </p>
-
-<p align="center">
-  Cartesian waypoint planning and trajectory execution
-  using MoveIt and Gazebo.
-</p>
-
-[View original demonstration](https://drive.google.com/file/d/1UoxxS-7pokdOwdiFl92AJ5L-Jqb-CuxH/view)
 
 ## Features
 
