@@ -1,4 +1,4 @@
-<h1 align="center">Robotic Arm Trajectory Planning GUI</h1>
+<h1 align="center">Robotic Arm Motion Planning and Control</h1>
 
 <p align="center">
   Motion planning, waypoint programming, and control
